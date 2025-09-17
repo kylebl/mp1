@@ -1,0 +1,5 @@
+main {
+    font-size: calc(12px + 1vw);
+    font-family: "Nunito Sans", sans-serif;
+    padding-right: 10px;
+}

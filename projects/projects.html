@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../index.css" type="text/css">
+    <link rel="stylesheet" href="projects.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <title>Projects | Kyle's Resume</title>
+  </head>
+  <body>
+    <div id="page-wrapper">
+      <header>
+        <h1>Projects</h1>
+        <p>Coursework and personal work. Calculator demo at the bottom of this page.</p>
+      </header>
+
+      <div id="container">
+        <nav>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../education/edu.html">Education</a></li>
+            <li><a href="../exp/exp.html">Experiences</a></li>
+            <li><a href="../skills/skills.html">Skills</a></li>
+            <li><a href="../ref/ref.html">References</a></li>
+            <li><a href="projects.html">Projects</a></li>
+          </ul>
+        </nav>
+
+        <main>
+          <div class="textsection">
+            <h2>Congo Mines GIS Project</h2>
+            <ul>
+              <li>Performed a spatial analysis of the locations and infrastructure capabilities of mines in the Congo</li>
+              <li>Analyzed main methods of resource transport, capacity to export resources, and potential environmental impacts</li>
+              <li>Looked at effect of the war in the Eastern Congo on these mines, and how Rwanda has taken control over many rare earth metal mines</li>
+            </ul>
+            <h2>Lagos Nigeria Land Use Change Analysis</h2>
+            <ul>
+              <li>Performed a land use analysis on the greater Lagos, Nigera, area between 2000 and 2020</li>
+              <li>Used k-means clustering to classify land into differnent classes, and then determined change between 2000 and 2020</li>
+              <li>Reserached reasons behind this found change</li>
+              <li>Wrote report and gave group presentation</li>
+            </ul>
+          </div>
+          <div class="calculator">
+            <h3>JavaScript Calculator</h3>
+            <div class="inputs">
+              <label for="one">Give a number: </label><input id="one">
+              <label for="two">Give a number: </label><input id="two">
+            </div>
+            <div class="buttons">
+              <button onclick="doAdd()">+</button>
+              <button onclick="doSub()">-</button>
+              <button onclick="doMul()">*</button>
+              <button onclick="doDiv()">/</button>
+              <button onclick="doPow()">**</button>
+              <button onclick="doClear()">Clear</button>
+            </div>
+            <div class="output">
+              <h2 id="output"></h2>
+            </div>
+          </div>
+        </main>
+      </div>
+
+      <footer>
+          <p>All rights reserved &#169;
+              <a href="../credits.html">Credits</a>
+          </p>
+      </footer>
+    </div>
+
+    <script src="../index.js"></script>
+  </body>
+</html>

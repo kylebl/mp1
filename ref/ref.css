@@ -1,0 +1,13 @@
+main h3{
+    font-size: calc(12px + 1vw);
+    font-family: "Nunito Sans", sans-serif;
+    padding-right: 10px;
+
+}
+
+main p{
+    font-size: calc(4px + 1vw);
+    font-family: "Nunito Sans", sans-serif;
+    padding-bottom: 26px;
+    padding-right: 10px;
+}
